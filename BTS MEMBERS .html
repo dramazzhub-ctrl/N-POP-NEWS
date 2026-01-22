@@ -1,0 +1,145 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N-POP Nigeria | Music Idols & Artists</title>
+  <meta name="description" content="N-POP Nigeria — the home of Nigerian pop idols, artists, groups, news, debuts, and fan culture." />
+  <style>
+    :root{
+      --bg:#0b0b0f;
+      --card:#141420;
+      --accent:#8b1d2c; /* oxblood */
+      --text:#f5f5f7;
+      --muted:#b8b8c2;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu; background:var(--bg); color:var(--text);
+    }
+    a{color:inherit; text-decoration:none}
+    header{
+      position:sticky; top:0; z-index:50; backdrop-filter: blur(10px);
+      background:linear-gradient(180deg, rgba(11,11,15,.85), rgba(11,11,15,.55));
+      border-bottom:1px solid rgba(255,255,255,.06)
+    }
+    .nav{max-width:1200px; margin:auto; padding:14px 16px; display:flex; align-items:center; justify-content:space-between}
+    .brand{font-weight:800; letter-spacing:.5px}
+    .brand span{color:var(--accent)}
+    .links a{margin-left:16px; color:var(--muted)}
+    .links a:hover{color:var(--text)}.hero{max-width:1200px; margin:40px auto; padding:0 16px; display:grid; gap:28px}
+.hero-card{
+  background: radial-gradient(1200px 400px at 10% -10%, rgba(139,29,44,.25), transparent), var(--card);
+  border:1px solid rgba(255,255,255,.06); border-radius:24px; padding:32px
+}
+.tag{display:inline-block; padding:6px 12px; border-radius:999px; background:rgba(139,29,44,.15); color:#ffb3be}
+h1{font-size:clamp(32px,6vw,56px); margin:16px 0}
+p{color:var(--muted); max-width:700px}
+.cta{display:flex; gap:12px; margin-top:18px}
+.btn{
+  padding:12px 18px; border-radius:14px; border:1px solid rgba(255,255,255,.1); background:#1b1b2a; cursor:pointer
+}
+.btn.primary{background:var(--accent)}
+
+.grid{max-width:1200px; margin:20px auto 60px; padding:0 16px; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px}
+.card{background:var(--card); border:1px solid rgba(255,255,255,.06); border-radius:20px; padding:20px}
+.card h3{margin:10px 0}
+
+footer{border-top:1px solid rgba(255,255,255,.06); padding:24px 16px; color:var(--muted)}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">N<span>-</span>POP Nigeria</div>
+      <nav class="links">
+        <a href="#artists">Artists</a>
+        <a href="#groups">Groups</a>
+        <a href="#news">News</a>
+        <a href="#debuts">Debuts</a>
+        <a href="#submit">Submit Artist</a>
+      </nav>
+    </div>
+  </header>  <main>
+    <section class="hero">
+      <div class="hero-card">
+        <span class="tag">Nigeria • Global • Idol Culture</span>
+        <h1>The Home of N‑POP Idols & Artists</h1>
+        <p>Discover Nigerian pop idols, girl groups, boy groups, solo artists, debuts, visuals, and fan culture — all in one global-ready platform.</p>
+        <div class="cta">
+          <button class="btn primary">Explore Artists</button>
+          <button class="btn">Submit an Artist</button>
+        </div>
+      </div>
+    </section><section class="grid" id="artists">
+  <div class="card" style="grid-column:1/-1; background:linear-gradient(135deg, rgba(139,29,44,.25), rgba(20,20,32,.9));">
+    <h2>🌟 Launch Feature: ASTRAL GEMS</h2>
+    <p>Nigeria’s rising global girl group leading the N‑POP wave. Debut era: <strong>VOLCANIC</strong>.</p>
+    <p><strong>Members:</strong> D1VA (Leader), JAYNE (Maknae), EMILY MINJI, LLOVIEE</p>
+    <p><strong>Concept:</strong> Powerful, global, no visual hole.</p>
+  </div>
+  <div class="card">
+    <h3>🎤 Solo Artists</h3>
+    <p>Profiles, discography, visuals, and socials.</p>
+  </div>
+  <div class="card" id="groups">
+    <h3>💎 Idol Groups</h3>
+    <p>Girl groups, boy groups, members, roles.</p>
+  </div>
+  <div class="card" id="debuts">
+    <h3>🔥 Debuts & Comebacks</h3>
+    <p>Track new releases and eras.</p>
+  </div>
+  <div class="card" id="news">
+    <h3>📰 N‑POP News</h3>
+    <p>Updates, interviews, and trends.</p>
+  </div>
+</section>
+
+<!-- Astral Gems Full Profile -->
+<section class="grid" id="astral-gems">
+  <div class="card" style="grid-column:1/-1">
+    <h2>ASTRAL GEMS — Official Profile</h2>
+    <p><strong>Type:</strong> Nigerian Global Girl Group (N‑POP)</p>
+    <p><strong>Debut:</strong> Volcanic</p>
+    <p><strong>Concept:</strong> Power, elegance, global sound. No visual hole.</p>
+  </div>
+  <div class="card"><h3>D1VA (benita)</h3><p>Leader • Dancer •main Rapper • sub Vocalist songwriter<br>Born July 3 • Age 21</p></div>
+  <div class="card"><h3>JAYNE (Praise)</h3><p>Maknae • Dancer •lead Vocalist • <br>Born May 1 • Age 16</p></div>
+  <div class="card"><h3>EMILY MINJI (Mily)</h3><p>main Vocalist songwriter • Dancer<br>Born March 25 • Age 18</p></div>
+  <div class="card"><h3>LLOVIEE (Loveth)</h3><p>Lead Rapper • songwriter • Dancer<br>Born Sept 24 • Age 20</p></div>
+</section>
+
+<!-- Artist Template -->
+<section class="grid" id="template">
+  <div class="card" style="grid-column:1/-1">
+    <h2>Artist / Group Profile Template</h2>
+    <p>Name • Stage Name • Roles • Debut • Discography • Socials • Visuals</p>
+    <p>This template is used for all verified N‑POP artists.</p>
+  </div>
+</section>
+
+<!-- Submit Artist -->
+<section class="grid" id="submit">
+  <div class="card" style="grid-column:1/-1">
+    <h2>Submit an Artist</h2>
+    <p>Are you an upcoming Nigerian artist or idol group? Apply to be featured on N‑POP Nigeria.</p>
+    <p>Email submissions coming soon.</p>
+  </div>
+</section>
+
+<!-- News Section -->
+<section class="grid" id="news">
+  <div class="card" style="grid-column:1/-1">
+    <h2>N‑POP News & Debut Tracker</h2>
+    <p>Latest debuts, comebacks, interviews, and industry updates.</p>
+  </div>
+</section>
+
+  </main>  <footer>
+    <div style="max-width:1200px;margin:auto">
+      © 2026 N‑POP Nigeria • Built for the culture
+    </div>
+  </footer>
+</body>
+</html>
